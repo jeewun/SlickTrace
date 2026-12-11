@@ -46,3 +46,8 @@ desktop.ini
 
 # Generated outputs
 outputs/
+
+# Local dataset folders
+data/Class_0/
+data/Class_1/
+data/sample/
